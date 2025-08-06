@@ -1,5 +1,3 @@
-# Resumo
-
 A publicação de conteúdos de forma distribuída entre vários canais de comunicação pode ser uma tarefa complexa e propensa a erros, o que torna o gerenciamento desses passos um empecilho para o alcance de resultados eficientes. Neste contexto, o objetivo da aplicação é proporcionar um meio integrado com as redes sociais, oferecendo um ambiente que gerencia o conteúdo por meio de estruturas pré-cadastradas e também publicação de forma automatizada. Isso é possível pelo cadastro de modelos (templates) de publicação, e também integração do sistema com APIs de plataformas de redes sociais. Desta forma, o projeto é uma solução prática que resolve a ineficiência da operação e minimiza a propensão a erros, contribuindo para o aumento de produtividade de times de marketing e afins.
 
 **Palavras-chave**: automação; redes sociais; gestão de conteúdo.
