@@ -1,1 +1,1 @@
-Welcome to the .github-synk wiki!
+![Logo Synk](https://github.com/Synk-App/.github/blob/main/assets/logo.png)
