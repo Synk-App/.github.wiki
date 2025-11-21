@@ -182,4 +182,4 @@ E, corroborando com o que foi dito, é importante também ressaltar que as consi
 
 # Arquitetura do banco de dados
 
-![Diagrama do banco de dados](https://github.com/Synk-App/.github/blob/1aec48f2a3f4bd266fac52ba26c52beb6a49c274/assets/db-diagram.png)
+![Diagrama do banco de dados](https://github.com/Synk-App/.github/blob/main/assets/db-diagram.png)
